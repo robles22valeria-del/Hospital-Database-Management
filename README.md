@@ -21,3 +21,10 @@ An academic group project developed for IS 380 at California State University, L
 ## Academic Information
 California State University, Long Beach
 Management Information Systems | Fall 2026
+
+## Database Architecture
+
+The EER diagram illustrates nine interconnected tables supporting hospital operations, including patient management, appointments, medical records, prescriptions, treatments, and billing.
+
+![Hospital Database EER Diagram](hospital-eer-diagram.png)
+
